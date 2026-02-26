@@ -1,0 +1,7 @@
+{
+    "eval_return_mean": -131.439,
+    "eval_return_std": 221.58155220821067,
+    "eval_steps_mean": 120.567,
+    "eval_steps_std": 93.35419385865855,
+    "eval_success_rate": 0.42
+}
